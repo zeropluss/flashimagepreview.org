@@ -32,40 +32,192 @@
     </header>
 
     <main class="main">
-        <section class="content-section">
+        <section class="hero-section">
             <div class="container">
                 <h1>Contact Flash Image Preview</h1>
-                <p>Get in touch with our team for support, feedback, or inquiries about our flash image preview tools.</p>
+                <p>Get in touch with our team for support, feedback, or inquiries about our flash image preview tools. We're here to help you make the most of our platform.</p>
+            </div>
+        </section>
+
+        <section class="content-section">
+            <div class="container">
+                <div class="intro-text">
+                    <p>At FlashImagePreview.org, we believe that open communication is essential to delivering exceptional service and continuously improving our flash image preview tools. Whether you need technical assistance, want to provide feedback, have questions about our services, or are interested in exploring business opportunities, we're eager to hear from you. Our dedicated team is committed to responding promptly and thoroughly to all inquiries, ensuring you receive the support and information you need.</p>
+
+                    <p>We value every interaction with our users, partners, and community members. Your insights, questions, and feedback help us refine our flash image preview technology, identify areas for improvement, and develop new features that address real user needs. Don't hesitate to reach out, regardless of whether your inquiry is simple or complex. We're here to support your success with our flash image preview platform.</p>
+                </div>
 
                 <div class="contact-grid">
                     <div class="contact-info">
-                        <h2>Get Support</h2>
-                        <p>Email: support@flashimagepreview.org</p>
-                        <p>Response time: Within 24 hours</p>
+                        <h2>Technical Support</h2>
+                        <p>Need help with our flash image preview tools? Our technical support team is ready to assist you with any issues, questions, or challenges you encounter while using our platform. We provide comprehensive support for all aspects of our flash image preview services, from basic usage questions to advanced technical troubleshooting.</p>
+                        <p><strong>Email:</strong> support@flashimagepreview.org</p>
+                        <p><strong>Response Time:</strong> Within 24 hours on business days</p>
+                        <p><strong>Support Hours:</strong> Monday - Friday, 9:00 AM - 6:00 PM EST</p>
+                        <p>When contacting support, please include detailed information about your issue, including browser version, device type, and any error messages you've encountered. Screenshots are particularly helpful for visual issues. The more information you provide, the faster we can diagnose and resolve your problem.</p>
 
                         <h2>Business Inquiries</h2>
-                        <p>Email: business@flashimagepreview.org</p>
-                        <p>For enterprise solutions and partnerships</p>
+                        <p>Interested in enterprise solutions, partnership opportunities, or custom implementations of our flash image preview technology? Our business development team is available to discuss collaboration opportunities, licensing arrangements, white-label solutions, and custom feature development that meets your organization's specific needs.</p>
+                        <p><strong>Email:</strong> business@flashimagepreview.org</p>
+                        <p><strong>Topics We Cover:</strong></p>
+                        <ul>
+                            <li>Enterprise licensing and volume discounts</li>
+                            <li>Custom flash image preview integrations</li>
+                            <li>Partnership and reseller opportunities</li>
+                            <li>White-label solutions and branding</li>
+                            <li>API access and developer resources</li>
+                            <li>Consulting services and technical guidance</li>
+                        </ul>
 
-                        <h2>Privacy & Legal</h2>
-                        <p>Email: legal@flashimagepreview.org</p>
-                        <p>For privacy and legal matters</p>
+                        <h2>Privacy & Legal Matters</h2>
+                        <p>For inquiries related to privacy policies, data protection, legal compliance, intellectual property, or other legal matters concerning our flash image preview services, please contact our legal team. We take privacy and legal compliance seriously and are committed to transparency in all our operations.</p>
+                        <p><strong>Email:</strong> legal@flashimagepreview.org</p>
+                        <p><strong>Response Time:</strong> Within 48 hours</p>
+                        <p>Our legal team handles GDPR requests, CCPA compliance inquiries, copyright concerns, trademark questions, and general legal correspondence. For urgent legal matters, please mark your email as "URGENT" in the subject line.</p>
+
+                        <h2>Press & Media Inquiries</h2>
+                        <p>Members of the media seeking information about FlashImagePreview.org, requesting interviews, or needing press materials should contact our media relations team. We're happy to provide additional information about our flash image preview technology, company background, and industry perspectives.</p>
+                        <p><strong>Email:</strong> press@flashimagepreview.org</p>
+                        <p>Available resources include company logos, product screenshots, executive biographies, and technical specifications. We can also arrange interviews with our leadership team and technical experts for feature stories and industry publications.</p>
+
+                        <h2>Feedback & Feature Requests</h2>
+                        <p>We actively encourage user feedback and feature suggestions. Your real-world experience with our flash image preview tools provides invaluable insights that drive our development roadmap. Whether you have ideas for new features, suggestions for improving existing functionality, or general feedback about your experience, we want to hear from you.</p>
+                        <p><strong>Email:</strong> feedback@flashimagepreview.org</p>
+                        <p>While we read and consider all feedback carefully, please note that we cannot implement every suggestion due to resource constraints and strategic priorities. However, frequently requested features and improvements that align with our vision often find their way into future releases.</p>
+
+                        <h2>Security & Bug Reports</h2>
+                        <p>If you've discovered a security vulnerability or significant bug in our flash image preview platform, please report it responsibly to our security team. We take security issues seriously and work promptly to address confirmed vulnerabilities.</p>
+                        <p><strong>Email:</strong> security@flashimagepreview.org</p>
+                        <p><strong>Please Include:</strong></p>
+                        <ul>
+                            <li>Detailed description of the vulnerability or bug</li>
+                            <li>Steps to reproduce the issue</li>
+                            <li>Potential security impact</li>
+                            <li>Your contact information for follow-up</li>
+                        </ul>
+                        <p>We appreciate responsible disclosure and will acknowledge receipt of security reports within 24 hours. For confirmed vulnerabilities, we typically provide patches or workarounds within 72 hours for critical issues.</p>
                     </div>
 
                     <div class="contact-form">
-                        <h2>Send us a Message</h2>
-                        <form>
-                            <input type="text" placeholder="Your Name" required>
-                            <input type="email" placeholder="Your Email" required>
-                            <select>
-                                <option>General Inquiry</option>
-                                <option>Technical Support</option>
-                                <option>Business Partnership</option>
-                                <option>Bug Report</option>
-                            </select>
-                            <textarea placeholder="Your Message" rows="5" required></textarea>
+                        <h2>Send Us a Message</h2>
+                        <p>Use the form below to send us a message directly. We'll route your inquiry to the appropriate team member and respond as quickly as possible. All fields are required to ensure we have the information needed to assist you effectively.</p>
+                        <form action="/contact-submit/" method="POST">
+                            <div class="form-group">
+                                <label for="name">Your Name</label>
+                                <input type="text" id="name" name="name" placeholder="John Doe" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Your Email Address</label>
+                                <input type="email" id="email" name="email" placeholder="john@example.com" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="company">Company/Organization (Optional)</label>
+                                <input type="text" id="company" name="company" placeholder="Your Company Name">
+                            </div>
+                            <div class="form-group">
+                                <label for="category">Inquiry Type</label>
+                                <select id="category" name="category" required>
+                                    <option value="">Select an option</option>
+                                    <option value="general">General Inquiry</option>
+                                    <option value="support">Technical Support</option>
+                                    <option value="business">Business Partnership</option>
+                                    <option value="bug">Bug Report</option>
+                                    <option value="feature">Feature Request</option>
+                                    <option value="press">Press Inquiry</option>
+                                    <option value="legal">Legal/Privacy Matter</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="subject">Subject</label>
+                                <input type="text" id="subject" name="subject" placeholder="Brief subject line" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="message">Your Message</label>
+                                <textarea id="message" name="message" placeholder="Please provide detailed information about your inquiry..." rows="8" required></textarea>
+                            </div>
+                            <div class="form-group">
+                                <label>
+                                    <input type="checkbox" name="newsletter" value="yes">
+                                    Subscribe to our newsletter for updates about flash image preview features and tips
+                                </label>
+                            </div>
                             <button type="submit" class="btn btn-primary">Send Message</button>
                         </form>
+                        <p class="form-note">By submitting this form, you agree to our <a href="/privacy-policy/">Privacy Policy</a> and consent to us using your contact information to respond to your inquiry.</p>
+                    </div>
+                </div>
+
+                <div class="additional-contact-info">
+                    <h2>Additional Ways to Connect</h2>
+
+                    <div class="connection-methods">
+                        <div class="method-item">
+                            <h3>Social Media</h3>
+                            <p>Follow us on social media for the latest updates, tips, and news about flash image preview technology. We regularly share tutorials, feature announcements, and industry insights across our social channels.</p>
+                            <ul>
+                                <li>Twitter: @FlashImagePreview</li>
+                                <li>LinkedIn: FlashImagePreview.org</li>
+                                <li>Facebook: /FlashImagePreview</li>
+                                <li>Instagram: @flashimagepreview</li>
+                            </ul>
+                        </div>
+
+                        <div class="method-item">
+                            <h3>Community Forums</h3>
+                            <p>Join our community forums to connect with other flash image preview users, share tips and tricks, ask questions, and participate in discussions about image viewing technology. Our community includes photographers, developers, designers, and image enthusiasts from around the world.</p>
+                            <p><strong>Forum URL:</strong> community.flashimagepreview.org</p>
+                        </div>
+
+                        <div class="method-item">
+                            <h3>Documentation & Resources</h3>
+                            <p>Before reaching out, you might find answers to your questions in our comprehensive documentation. We maintain extensive guides, tutorials, API documentation, and FAQ resources that cover most common topics related to our flash image preview tools.</p>
+                            <p><strong>Documentation:</strong> docs.flashimagepreview.org</p>
+                            <p><strong>API Reference:</strong> api.flashimagepreview.org</p>
+                            <p><strong>Video Tutorials:</strong> Available on our YouTube channel</p>
+                        </div>
+
+                        <div class="method-item">
+                            <h3>Office Hours</h3>
+                            <p>We host virtual office hours twice per month where you can speak directly with our team members, ask questions in real-time, and get live demonstrations of flash image preview features. These sessions are open to all users and provide an excellent opportunity for direct interaction with our team.</p>
+                            <p><strong>Schedule:</strong> First and third Tuesday of each month, 2:00 PM EST</p>
+                            <p><strong>Registration:</strong> Sign up through our community forum</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="response-commitment">
+                    <h2>Our Commitment to You</h2>
+                    <p>When you contact FlashImagePreview.org, you can expect:</p>
+                    <ul>
+                        <li><strong>Prompt Responses:</strong> We aim to respond to all inquiries within 24 hours on business days, with many responses coming much sooner.</li>
+                        <li><strong>Personalized Attention:</strong> Every inquiry is read by a real person who takes the time to understand your specific situation and needs.</li>
+                        <li><strong>Clear Communication:</strong> We provide clear, jargon-free explanations and step-by-step guidance tailored to your technical level.</li>
+                        <li><strong>Follow-Through:</strong> We stay engaged until your issue is resolved or your question is fully answered, including follow-up communications as needed.</li>
+                        <li><strong>Confidentiality:</strong> All communications are handled with strict confidentiality, and we never share your information with third parties.</li>
+                    </ul>
+                </div>
+
+                <div class="faq-contact">
+                    <h2>Frequently Asked Contact Questions</h2>
+
+                    <div class="faq-item">
+                        <h3>How quickly will I receive a response?</h3>
+                        <p>Most inquiries receive responses within 24 hours on business days. Technical support requests are prioritized, and critical issues are addressed even more quickly. For urgent matters, please indicate urgency in your subject line.</p>
+                    </div>
+
+                    <div class="faq-item">
+                        <h3>Can I schedule a call with your team?</h3>
+                        <p>Yes, for business inquiries and enterprise discussions, we're happy to schedule phone or video calls. Contact our business team to arrange a convenient time. Technical support is primarily handled via email for documentation purposes, but phone support may be available for complex issues.</p>
+                    </div>
+
+                    <div class="faq-item">
+                        <h3>Do you offer on-site support or training?</h3>
+                        <p>For enterprise customers, we can arrange on-site training, implementation support, and consultation services. Contact our business team to discuss your specific needs and receive a customized proposal.</p>
+                    </div>
+
+                    <div class="faq-item">
+                        <h3>How do I report urgent security issues?</h3>
+                        <p>Email security@flashimagepreview.org with "URGENT SECURITY" in the subject line. Include detailed information about the vulnerability and steps to reproduce. We treat security reports with highest priority and respond within hours, not days.</p>
                     </div>
                 </div>
             </div>
