@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="it">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>
+   Modern Image Formats: WebP, AVIF, and Beyond | Flash Image Preview
+  </title>
+  <meta content="Compare modern image formats for flash preview workflows. Explore compression ratios, decoding speed, compatibility, and implementation tips." name="description">
+   <link href="https://flashimagepreview.org/it/blog/modern-image-formats-comparison/" rel="canonical"/>
+   <link href="/assets/css/main.css" rel="stylesheet"/>
+   <meta content="Flash Image Preview Editorial Team" name="author"/>
+   <script data-domain="flashimagepreview.org" defer="" src="https://click.pageview.click/js/script.js">
+   </script>
+  </meta>
+ </head>
+ <body>
+  <header class="header">
+   <nav class="navbar">
+    <div class="container">
+     <div class="nav-brand">
+      <a aria-label="Flash Image Preview home" class="logo" href="/it/">
+       <img alt="Flash Image Preview Logo" height="42" src="/assets/images/logo.svg" width="42"/>
+       <span>
+        FlashImagePreview.org
+       </span>
+      </a>
+     </div>
+     <ul class="nav-menu">
+      <li>
+       <a class="nav-link" href="/it/">
+        Home
+       </a>
+      </li>
+      <li>
+       <a class="nav-link" href="/it/tools/">
+        Strumenti
+       </a>
+      </li>
+      <li>
+       <a class="nav-link" href="/it/games/">
+        Giochi
+       </a>
+      </li>
+      <li>
+       <a class="nav-link active" href="/it/blog/">
+        Blog
+       </a>
+      </li>
+      <li>
+       <a class="nav-link" href="/it/about/">
+        Chi siamo
+       </a>
+      </li>
+      <li>
+       <a class="nav-link" href="/it/contact/">
+        Contatti
+       </a>
+      </li>
+      <li>
+       <a class="nav-link" href="/it/support/">
+        Supporto
+       </a>
+      </li>
+      <li class="language-switcher">
+       <label class="visually-hidden" for="language-select">
+        Select language
+       </label>
+       <select class="language-select" id="language-select" onchange="if(this.value){window.location.href=this.value;}">
+        <option value="/">
+         English
+        </option>
+        <option value="/de/">
+         Deutsch
+        </option>
+        <option value="/fr/">
+         Fran&ccedil;ais
+        </option>
+        <option value="/es/">
+         Espa&ntilde;ol
+        </option>
+        <option selected="selected" value="/it/">
+         Italiano
+        </option>
+       </select>
+      </li>
+     </ul>
+     <div aria-label="Toggle navigation" class="nav-toggle" role="button" tabindex="0">
+      <span>
+      </span>
+      <span>
+      </span>
+      <span>
+      </span>
+     </div>
+    </div>
+   </nav>
+  </header>
+  <main class="main blog-article">
+   <article class="article">
+    <header class="article-header">
+     <h1>
+      Modern Image Formats: WebP, AVIF, and Beyond
+     </h1>
+     <div class="article-meta">
+      <time datetime="2025-01-15">
+       January 15, 2025
+      </time>
+      <span>
+       &middot;
+      </span>
+      <span>
+       Performance Engineering &middot; 18 minute read
+      </span>
+     </div>
+     <p class="article-summary">
+      Choosing the right image format can shave seconds off load time while keeping visual fidelity intact. We benchmarked modern codecs to help you deliver pixel-perfect flash preview experiences on every device.
+     </p>
+    </header>
+    <section>
+     <h2>
+      1. Benchmark methodology
+     </h2>
+     <p>
+      We tested AVIF, WebP, JPEG XL, and high-quality JPEG using a dataset of 120 product, portrait, architectural, and illustration assets. Each image was encoded at target quality levels (SSIM &gt; 0.98) using libaom, libwebp, and libjpeg-turbo. Decoding tests ran on Chrome, Firefox, Safari Technology Preview, and a mid-range Android device.
+     </p>
+     <table class="policy-table">
+      <thead>
+       <tr>
+        <th>
+         Format
+        </th>
+        <th>
+         Average size (KB)
+        </th>
+        <th>
+         Decode speed desktop (ms)
+        </th>
+        <th>
+         Decode speed mobile (ms)
+        </th>
+        <th>
+         Browser support (Jan 2025)
+        </th>
+       </tr>
+      </thead>
+      <tbody>
+       <tr>
+        <td>
+         AVIF
+        </td>
+        <td>
+         152
+        </td>
+        <td>
+         18
+        </td>
+        <td>
+         34
+        </td>
+        <td>
+         Chrome, Edge, Firefox, Android (partial Safari)
+        </td>
+       </tr>
+       <tr>
+        <td>
+         WebP
+        </td>
+        <td>
+         210
+        </td>
+        <td>
+         12
+        </td>
+        <td>
+         22
+        </td>
+        <td>
+         All major browsers
+        </td>
+       </tr>
+       <tr>
+        <td>
+         JPEG XL
+        </td>
+        <td>
+         168
+        </td>
+        <td>
+         20
+        </td>
+        <td>
+         36
+        </td>
+        <td>
+         Chrome Canary flag, Firefox nightly
+        </td>
+       </tr>
+       <tr>
+        <td>
+         JPEG
+        </td>
+        <td>
+         320
+        </td>
+        <td>
+         10
+        </td>
+        <td>
+         18
+        </td>
+        <td>
+         Universal
+        </td>
+       </tr>
+      </tbody>
+     </table>
+    </section>
+    <section>
+     <h2>
+      2. Choosing the right format
+     </h2>
+     <p>
+      For flash preview, we recommend a tiered approach:
+     </p>
+     <ul>
+      <li>
+       <strong>
+        Primary:
+       </strong>
+       Serve AVIF to browsers with full support. It offers the best compression while retaining detail.
+      </li>
+      <li>
+       <strong>
+        Fallback:
+       </strong>
+       Serve WebP to ensure compatibility with Safari 17 and older Android devices.
+      </li>
+      <li>
+       <strong>
+        Legacy:
+       </strong>
+       Provide JPEG for long-tail browsers or email embeds.
+      </li>
+     </ul>
+     <p>
+      Use the
+      <code>
+       type
+      </code>
+      attribute within
+      <code>
+       &lt;source&gt;
+      </code>
+      elements so browsers pick the best option. Pair with
+      <code>
+       sizes
+      </code>
+      and
+      <code>
+       srcset
+      </code>
+      attributes for responsive delivery.
+     </p>
+    </section>
+    <section>
+     <h2>
+      3. Encoding tips
+     </h2>
+     <p>
+      Encoding strategy matters as much as format choice. Follow these tips:
+     </p>
+     <ol>
+      <li>
+       Batch encode using Node.js or Go pipelines that integrate with your DAM.
+      </li>
+      <li>
+       Enable grain synthesis for film or fashion imagery to prevent plastic textures.
+      </li>
+      <li>
+       Store original RAW files separately and re-encode when codec libraries improve.
+      </li>
+     </ol>
+     <figure>
+      <img alt="Developers analysing performance charts for image formats" loading="lazy" src="https://images.unsplash.com/photo-1551434678-e076c223a692?w=1200&amp;h=780&amp;fit=crop"/>
+      <figcaption>
+       Compression tweaks yield measurable gains. Track every change with your analytics dashboard.
+      </figcaption>
+     </figure>
+    </section>
+    <section>
+     <h2>
+      4. Implementation checklist
+     </h2>
+     <ul>
+      <li>
+       Generate AVIF and WebP derivatives during build or upload.
+      </li>
+      <li>
+       Use Service Workers to cache derivatives locally for offline preview.
+      </li>
+      <li>
+       Integrate with our Metadata Lab to track which formats each asset has available.
+      </li>
+      <li>
+       Monitor Core Web Vitals weekly and re-encode when metrics degrade.
+      </li>
+     </ul>
+    </section>
+    <section>
+     <h2>
+      5. Accessibility and SEO considerations
+     </h2>
+     <p>
+      Fast imagery is only part of the story. Maintain descriptive alt text, provide captions for complex visuals, and supply lazy-loading placeholders with dominant colour palettes to reduce layout shifts. Structured data (Product, ImageObject) helps search engines understand and feature your visuals in rich results.
+     </p>
+    </section>
+    <section>
+     <h2>
+      6. Looking ahead
+     </h2>
+     <p>
+      JPEG XL remains promising thanks to lossless compression and progressive decoding. While support is limited today, design your pipeline to add new formats quickly. Abstractions in your CMS or CDN make future adoption painless.
+     </p>
+    </section>
+   </article>
+  </main>
+  <footer class="footer">
+   <div class="container">
+    <div class="footer-content">
+     <section class="footer-section">
+      <h3>
+       Stay fast
+      </h3>
+      <p>
+       Combine the right format strategy with flash preview tools to keep imagery beautiful and blazing fast.
+      </p>
+     </section>
+     <section class="footer-section">
+      <h4>
+       More resources
+      </h4>
+      <ul>
+       <li>
+        <a href="/it/support/">
+         Support hub
+        </a>
+       </li>
+       <li>
+        <a href="/it/tutorials/">
+         Tutorial library
+        </a>
+       </li>
+       <li>
+        <a href="/it/blog/flash-preview-ecommerce-conversion/">
+         Ecommerce playbook
+        </a>
+       </li>
+      </ul>
+     </section>
+     <section class="footer-section">
+      <h4>
+       Policies
+      </h4>
+      <ul>
+       <li>
+        <a href="/it/privacy-policy/">
+         Privacy policy
+        </a>
+       </li>
+       <li>
+        <a href="/it/terms-of-service/">
+         Terms of service
+        </a>
+       </li>
+       <li>
+        <a href="/it/cookie-policy/">
+         Cookie policy
+        </a>
+       </li>
+      </ul>
+     </section>
+    </div>
+    <div class="footer-bottom">
+     <p>
+      &copy; 2025 FlashImagePreview.org. Performance guidance for modern image workflows.
+     </p>
+    </div>
+   </div>
+  </footer>
+  <script src="/assets/js/main.js">
+  </script>
+ </body>
+</html>

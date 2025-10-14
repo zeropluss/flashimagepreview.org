@@ -1,0 +1,605 @@
+<!DOCTYPE html>
+<html lang="fr">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>
+   Flash Image Preview Games | Interactive Visual Training Lab
+  </title>
+  <meta content="Play browser-based games that demonstrate flash image preview performance. Build visual memory, detail recognition, and localisation awareness through original interactive experiences." name="description"/>
+  <link href="https://flashimagepreview.org/fr/games/" rel="canonical"/>
+  <link href="/assets/css/main.css" rel="stylesheet"/>
+  <script data-domain="flashimagepreview.org" defer="" src="https://click.pageview.click/js/script.js">
+  </script>
+ </head>
+ <body>
+  <header class="header">
+   <nav class="navbar">
+    <div class="container">
+     <div class="nav-brand">
+      <a aria-label="Flash Image Preview home" class="logo" href="/fr/">
+       <img alt="Flash Image Preview Logo" height="42" src="/assets/images/logo.svg" width="42"/>
+       <span>
+        FlashImagePreview.org
+       </span>
+      </a>
+     </div>
+     <ul class="nav-menu">
+      <li>
+       <a class="nav-link" href="/fr/">
+        Accueil
+       </a>
+      </li>
+      <li>
+       <a class="nav-link" href="/fr/tools/">
+        Outils
+       </a>
+      </li>
+      <li>
+       <a class="nav-link active" href="/fr/games/">
+        Jeux
+       </a>
+      </li>
+      <li>
+       <a class="nav-link" href="/fr/blog/">
+        Blog
+       </a>
+      </li>
+      <li>
+       <a class="nav-link" href="/fr/about/">
+        &Agrave; propos
+       </a>
+      </li>
+      <li>
+       <a class="nav-link" href="/fr/contact/">
+        Contact
+       </a>
+      </li>
+      <li>
+       <a class="nav-link" href="/fr/support/">
+        Support
+       </a>
+      </li>
+      <li class="language-switcher">
+       <label class="visually-hidden" for="language-select">
+        Select language
+       </label>
+       <select class="language-select" id="language-select" onchange="if(this.value){window.location.href=this.value;}">
+        <option value="/">
+         English
+        </option>
+        <option value="/de/">
+         Deutsch
+        </option>
+        <option selected="selected" value="/fr/">
+         Fran&ccedil;ais
+        </option>
+        <option value="/es/">
+         Espa&ntilde;ol
+        </option>
+        <option value="/it/">
+         Italiano
+        </option>
+       </select>
+      </li>
+     </ul>
+     <div aria-label="Toggle navigation" class="nav-toggle" role="button" tabindex="0">
+      <span>
+      </span>
+      <span>
+      </span>
+      <span>
+      </span>
+     </div>
+    </div>
+   </nav>
+  </header>
+  <main class="main">
+   <section class="hero-section games-hero">
+    <div class="container hero-layout">
+     <div class="hero-text">
+      <h1 class="hero-title">
+       Interactive labs that sharpen visual judgement
+      </h1>
+      <p class="hero-description">
+       These original Flash Image Preview games train photographers, ecommerce teams, and localisation managers to spot issues quickly. Every interaction demonstrates low-latency rendering, multilingual captions, and accessibility-friendly design.
+      </p>
+      <div class="hero-buttons">
+       <a class="btn btn-primary" href="#memory-challenge">
+        Play Memory Challenge
+       </a>
+       <a class="btn btn-secondary" href="#quiz-lab">
+        Try Image Intelligence Quiz
+       </a>
+      </div>
+     </div>
+     <div class="hero-media">
+      <img alt="Team reviewing interactive prototypes" loading="lazy" src="https://images.unsplash.com/photo-1468971050039-be99497410af?w=900&amp;h=600&amp;fit=crop"/>
+     </div>
+    </div>
+   </section>
+   <section class="intro-section">
+    <div class="container">
+     <h2>
+      Why games belong in an image workflow
+     </h2>
+     <p>
+      Interactive scenarios provide measurable practice for skills that can otherwise feel abstract. Each game records speed, accuracy, and localisation awareness. Your team can repeat exercises weekly and monitor improvement while experiencing the same flash preview core that powers our production tools.
+     </p>
+     <div class="benefits-grid">
+      <article class="benefit-item">
+       <h3>
+        Improve visual memory
+       </h3>
+       <p>
+        Remember subtle lighting differences, lens distortions, or product defects before they reach customers.
+       </p>
+      </article>
+      <article class="benefit-item">
+       <h3>
+        Strengthen localisation
+       </h3>
+       <p>
+        Practice validating translated overlays, packaging details, and compliance markings in multiple languages.
+       </p>
+      </article>
+      <article class="benefit-item">
+       <h3>
+        Build accessibility intuition
+       </h3>
+       <p>
+        Understand how alt text, colour contrast, and descriptive captions become second nature through repetition.
+       </p>
+      </article>
+     </div>
+    </div>
+   </section>
+   <section class="memory-challenge" id="memory-challenge">
+    <div class="container">
+     <div class="section-header">
+      <h2>
+       Flash Memory Challenge
+      </h2>
+      <p>
+       Flip the cards, match related creative assets, and take note of the metadata hints. The faster you complete the deck, the stronger your recall becomes when facing real campaign deliverables.
+      </p>
+     </div>
+     <div class="memory-dashboard">
+      <div>
+       <span class="label">
+        Moves:
+       </span>
+       <span id="memory-moves">
+        0
+       </span>
+      </div>
+      <div>
+       <span class="label">
+        Matches:
+       </span>
+       <span id="memory-matches">
+        0
+       </span>
+       /8
+      </div>
+      <div>
+       <button class="btn btn-secondary" id="memory-reset">
+        Shuffle deck
+       </button>
+      </div>
+     </div>
+     <div aria-live="polite" class="memory-grid" id="memory-grid">
+     </div>
+     <p class="memory-note">
+      Image sources include editorial, product, and architectural scenes from Unsplash with explicit credit in the metadata overlay.
+     </p>
+    </div>
+   </section>
+   <section class="quiz-lab" id="quiz-lab">
+    <div class="container">
+     <div class="section-header">
+      <h2>
+       Image Intelligence Quiz
+      </h2>
+      <p>
+       Look closely at each image, then answer the localisation or quality control question. Immediate explanations reinforce best practices for flash image preview reviews.
+      </p>
+     </div>
+     <div aria-live="polite" class="quiz-card">
+      <img alt="Image trivia challenge" id="quiz-image" loading="lazy" src=""/>
+      <div class="quiz-content">
+       <h3 id="quiz-question">
+       </h3>
+       <div class="quiz-options" id="quiz-options">
+       </div>
+       <button class="btn btn-primary" disabled="" id="quiz-next">
+        Next question
+       </button>
+       <p aria-live="assertive" class="quiz-feedback" id="quiz-feedback">
+       </p>
+      </div>
+     </div>
+    </div>
+   </section>
+   <section class="video-library">
+    <div class="container">
+     <h2>
+      Behind the scenes
+     </h2>
+     <div class="video-grid">
+      <article class="video-card">
+       <iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen="" frameborder="0" height="315" src="https://www.youtube.com/embed/RXkldGMuMp0" title="Flash preview models overview" width="560">
+       </iframe>
+       <h3>
+        How flash preview models accelerate QA
+       </h3>
+       <p>
+        This walkthrough explains how AI models highlight anomalies, making our games feel both entertaining and educational.
+       </p>
+      </article>
+      <article class="video-card">
+       <iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen="" frameborder="0" height="315" src="https://www.youtube.com/embed/bHb57wsLDRU" title="Lightroom workflow" width="560">
+       </iframe>
+       <h3>
+        Professional workflow inspiration
+       </h3>
+       <p>
+        Adopt techniques from real photographers who rely on rapid preview and annotation to deliver on deadline.
+       </p>
+      </article>
+     </div>
+    </div>
+   </section>
+   <section class="cta-section">
+    <div class="container">
+     <div class="cta-content">
+      <h2>
+       Bring training into your next creative sprint
+      </h2>
+      <p>
+       Embed these mini-games into onboarding programmes or weekly stand-ups. Your team will develop sharper instincts while enjoying the same flash preview performance your customers expect.
+      </p>
+      <div class="cta-buttons">
+       <a class="btn btn-primary btn-large" href="/fr/tutorials/">
+        See more exercises
+       </a>
+       <a class="btn btn-secondary btn-large" href="/fr/contact/">
+        Share your results
+       </a>
+      </div>
+     </div>
+    </div>
+   </section>
+  </main>
+  <footer class="footer">
+   <div class="container">
+    <div class="footer-content">
+     <section class="footer-section">
+      <h3>
+       Flash Image Preview Labs
+      </h3>
+      <p>
+       Hands-on experiences that teach visual quality control, localisation accuracy, and accessible storytelling.
+      </p>
+     </section>
+     <section class="footer-section">
+      <h4>
+       Explore more
+      </h4>
+      <ul>
+       <li>
+        <a href="/fr/tools/">
+         Tool suite
+        </a>
+       </li>
+       <li>
+        <a href="/fr/blog/">
+         Insights blog
+        </a>
+       </li>
+       <li>
+        <a href="/fr/tutorials/">
+         Tutorials
+        </a>
+       </li>
+       <li>
+        <a href="/fr/support/">
+         Support hub
+        </a>
+       </li>
+      </ul>
+     </section>
+     <section class="footer-section">
+      <h4>
+       Compliance
+      </h4>
+      <ul>
+       <li>
+        <a href="/fr/privacy-policy/">
+         Privacy
+        </a>
+       </li>
+       <li>
+        <a href="/fr/terms-of-service/">
+         Terms
+        </a>
+       </li>
+       <li>
+        <a href="/fr/cookie-policy/">
+         Cookies
+        </a>
+       </li>
+       <li>
+        <a href="/fr/disclaimer/">
+         Disclaimer
+        </a>
+       </li>
+      </ul>
+     </section>
+     <section class="footer-section">
+      <h4>
+       Get in touch
+      </h4>
+      <ul>
+       <li>
+        <a href="/fr/contact/">
+         Contact team
+        </a>
+       </li>
+       <li>
+        <a href="mailto:support@flashimagepreview.org">
+         support@flashimagepreview.org
+        </a>
+       </li>
+       <li>
+        <a href="mailto:partnerships@flashimagepreview.org">
+         partnerships@flashimagepreview.org
+        </a>
+       </li>
+      </ul>
+     </section>
+    </div>
+    <div class="footer-bottom">
+     <p>
+      &copy; 2025 FlashImagePreview.org. Interactive experiences engineered for multilingual flash preview training.
+     </p>
+    </div>
+   </div>
+  </footer>
+  <script src="/assets/js/main.js">
+  </script>
+  <script>
+   const memoryPairs = [
+        {
+            id: 'camera-rig',
+            src: 'https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=320&h=220&fit=crop',
+            credit: 'Photo by Jakob Owens'
+        },
+        {
+            id: 'studio-light',
+            src: 'https://images.unsplash.com/photo-1521120098171-43100bfe7e8c?w=320&h=220&fit=crop',
+            credit: 'Photo by Kelly Sikkema'
+        },
+        {
+            id: 'editorial-team',
+            src: 'https://images.unsplash.com/photo-1521737604893-d14cc237f11d?w=320&h=220&fit=crop',
+            credit: 'Photo by Brooke Cagle'
+        },
+        {
+            id: 'architecture',
+            src: 'https://images.unsplash.com/photo-1496307042754-b4aa456c4a2d?w=320&h=220&fit=crop',
+            credit: 'Photo by Patrick Tomasso'
+        },
+        {
+            id: 'product-flatlay',
+            src: 'https://images.unsplash.com/photo-1512436991641-6745cdb1723f?w=320&h=220&fit=crop',
+            credit: 'Photo by Tyler van der Hoeven'
+        },
+        {
+            id: 'fashion-shoot',
+            src: 'https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=320&h=220&fit=crop',
+            credit: 'Photo by Joshua Rawson-Harris'
+        },
+        {
+            id: 'retouching-suite',
+            src: 'https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=320&h=220&fit=crop',
+            credit: 'Photo by Christopher Gower'
+        },
+        {
+            id: 'localisation',
+            src: 'https://images.unsplash.com/photo-1529333166437-7750a6dd5a70?w=320&h=220&fit=crop',
+            credit: 'Photo by Headway'
+        }
+    ];
+
+    const grid = document.getElementById('memory-grid');
+    const movesCounter = document.getElementById('memory-moves');
+    const matchesCounter = document.getElementById('memory-matches');
+    const resetButton = document.getElementById('memory-reset');
+
+    let firstCard = null;
+    let secondCard = null;
+    let moves = 0;
+    let matches = 0;
+    let lockBoard = false;
+
+    function shuffle(array) {
+        for (let i = array.length - 1; i > 0; i--) {
+            const j = Math.floor(Math.random() * (i + 1));
+            [array[i], array[j]] = [array[j], array[i]];
+        }
+        return array;
+    }
+
+    function createCard(data, index) {
+        const button = document.createElement('button');
+        button.className = 'memory-card';
+        button.dataset.id = data.id;
+        button.dataset.credit = data.credit;
+        button.setAttribute('aria-label', `Card ${index + 1}`);
+
+        const front = document.createElement('div');
+        front.className = 'card-face card-front';
+        front.textContent = '?';
+
+        const back = document.createElement('div');
+        back.className = 'card-face card-back';
+        back.innerHTML = `<img src="${data.src}" alt="${data.credit}"><span>${data.credit}</span>`;
+
+        button.appendChild(front);
+        button.appendChild(back);
+
+        button.addEventListener('click', () => handleCardClick(button));
+        return button;
+    }
+
+    function setupBoard() {
+        const cards = shuffle([...memoryPairs, ...memoryPairs]);
+        grid.innerHTML = '';
+        cards.forEach((card, index) => grid.appendChild(createCard(card, index)));
+        resetState();
+    }
+
+    function resetState() {
+        firstCard = null;
+        secondCard = null;
+        moves = 0;
+        matches = 0;
+        lockBoard = false;
+        movesCounter.textContent = moves;
+        matchesCounter.textContent = matches;
+        grid.querySelectorAll('.memory-card').forEach(card => {
+            card.disabled = false;
+            card.classList.remove('flipped', 'matched');
+        });
+    }
+
+    function handleCardClick(card) {
+        if (lockBoard || card === firstCard || card.classList.contains('matched')) {
+            return;
+        }
+
+        card.classList.add('flipped');
+
+        if (!firstCard) {
+            firstCard = card;
+            return;
+        }
+
+        secondCard = card;
+        moves++;
+        movesCounter.textContent = moves;
+        lockBoard = true;
+
+        if (firstCard.dataset.id === secondCard.dataset.id) {
+            firstCard.classList.add('matched');
+            secondCard.classList.add('matched');
+            firstCard.disabled = true;
+            secondCard.disabled = true;
+            matches++;
+            matchesCounter.textContent = matches;
+            resetSelection();
+        } else {
+            setTimeout(() => {
+                firstCard.classList.remove('flipped');
+                secondCard.classList.remove('flipped');
+                resetSelection();
+            }, 900);
+        }
+    }
+
+    function resetSelection() {
+        firstCard = null;
+        secondCard = null;
+        lockBoard = false;
+    }
+
+    resetButton.addEventListener('click', setupBoard);
+    setupBoard();
+
+    const quizData = [
+        {
+            image: 'https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=900&h=600&fit=crop',
+            question: 'Which localisation check matters most for this product image?',
+            options: [
+                'Verify translated packaging copy matches the market.',
+                'Change the product colour to match the regional palette.',
+                'Remove the depth of field blur.'
+            ],
+            answer: 0,
+            explanation: 'Packaging text often contains regulatory information. Reviewing translations ensures compliance across languages.'
+        },
+        {
+            image: 'https://images.unsplash.com/photo-1515378791036-0648a3ef77b2?w=900&h=600&fit=crop',
+            question: 'What is the best flash preview quality-control step here?',
+            options: [
+                'Check the alt text summarises the collaborative scene.',
+                'Reduce the number of people shown.',
+                'Convert the image to black and white.'
+            ],
+            answer: 0,
+            explanation: 'Accessibility is essential. Descriptive alt text helps screen reader users follow the story depicted.'
+        },
+        {
+            image: 'https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=900&h=600&fit=crop',
+            question: 'What should you inspect before approving this campaign image?',
+            options: [
+                'Ensure the camera model matches the product listing.',
+                'Blur the background completely.',
+                'Crop the photographer out of the frame.'
+            ],
+            answer: 0,
+            explanation: 'Accuracy builds trust. Confirm equipment details align with the product description and metadata.'
+        }
+    ];
+
+    const quizImage = document.getElementById('quiz-image');
+    const quizQuestion = document.getElementById('quiz-question');
+    const quizOptions = document.getElementById('quiz-options');
+    const quizNext = document.getElementById('quiz-next');
+    const quizFeedback = document.getElementById('quiz-feedback');
+    let quizIndex = 0;
+    let answered = false;
+
+    function loadQuizQuestion(index) {
+        const data = quizData[index];
+        quizImage.src = data.image;
+        quizQuestion.textContent = data.question;
+        quizOptions.innerHTML = '';
+        quizFeedback.textContent = '';
+        quizNext.disabled = true;
+        answered = false;
+
+        data.options.forEach((option, i) => {
+            const button = document.createElement('button');
+            button.className = 'quiz-option';
+            button.type = 'button';
+            button.textContent = option;
+            button.addEventListener('click', () => handleQuizAnswer(button, i === data.answer, data.explanation));
+            quizOptions.appendChild(button);
+        });
+    }
+
+    function handleQuizAnswer(button, correct, explanation) {
+        if (answered) return;
+        answered = true;
+        Array.from(quizOptions.children).forEach(btn => btn.disabled = true);
+        if (correct) {
+            button.classList.add('correct');
+            quizFeedback.textContent = `Correct: ${explanation}`;
+        } else {
+            button.classList.add('incorrect');
+            quizFeedback.textContent = `Consider this: ${explanation}`;
+        }
+        quizNext.disabled = false;
+    }
+
+    quizNext.addEventListener('click', () => {
+        quizIndex = (quizIndex + 1) % quizData.length;
+        loadQuizQuestion(quizIndex);
+    });
+
+    loadQuizQuestion(quizIndex);
+  </script>
+ </body>
+</html>

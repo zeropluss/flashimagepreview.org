@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flash Image Preview Games | Interaktive Trainingslabore</title>
+    <meta name="description" content="Spielen Sie browserbasierte Spiele, die Flash Image Preview demonstrieren. Trainieren Sie visuelles Gedächtnis, Detailerkennung und Lokalisierung mit echten Workflows.">
+    <link rel="canonical" href="https://flashimagepreview.org/de/games/">
+    <link rel="stylesheet" href="/assets/css/main.css">
+    <script defer data-domain="flashimagepreview.org" src="https://click.pageview.click/js/script.js"></script>
+</head>
+<body>
+    <header class="header">
+        <nav class="navbar">
+            <div class="container">
+                <div class="nav-brand">
+                    <a href="/de/" class="logo" aria-label="Startseite">
+                        <img src="/assets/images/logo.svg" alt="Flash Image Preview Logo" width="42" height="42">
+                        <span>FlashImagePreview.org</span>
+                    </a>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="/de/" class="nav-link">Startseite</a></li>
+                    <li><a href="/de/tools/" class="nav-link">Tools</a></li>
+                    <li><a href="/de/games/" class="nav-link active">Games</a></li>
+                    <li><a href="/de/blog/" class="nav-link">Blog</a></li>
+                    <li><a href="/de/about/" class="nav-link">Über uns</a></li>
+                    <li><a href="/de/contact/" class="nav-link">Kontakt</a></li>
+                    <li><a href="/de/support/" class="nav-link">Support</a></li>
+                    <li class="language-switcher">
+                        <label for="language-select" class="visually-hidden">Sprache wählen</label>
+                        <select id="language-select" onchange="if(this.value){window.location.href=this.value;}" class="language-select">
+                            <option value="/">English</option>
+                            <option value="/de/games/" selected>Deutsch</option>
+                            <option value="/fr/games/">Français</option>
+                            <option value="/es/games/">Español</option>
+                            <option value="/it/games/">Italiano</option>
+                        </select>
+                    </li>
+                </ul>
+                <div class="nav-toggle" aria-label="Navigation umschalten" role="button" tabindex="0">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="main">
+        <section class="hero-section games-hero">
+            <div class="container hero-layout">
+                <div class="hero-text">
+                    <h1 class="hero-title">Interaktive Labs schärfen visuelle Entscheidungen</h1>
+                    <p class="hero-description">Unsere Flash Image Preview Spiele vermitteln messbares Training für Fototeams, Ecommerce-Manager und Lokalisierungsprofis. Jede Interaktion demonstriert niedrige Latenz, mehrsprachige Overlays und barrierefreie Gestaltung.</p>
+                    <div class="hero-buttons">
+                        <a href="#memory-challenge" class="btn btn-primary">Memory Challenge starten</a>
+                        <a href="#quiz-lab" class="btn btn-secondary">Image Intelligence Quiz</a>
+                    </div>
+                </div>
+                <div class="hero-media">
+                    <img src="https://images.unsplash.com/photo-1468971050039-be99497410af?w=900&h=600&fit=crop" alt="Team testet interaktive Prototypen" loading="lazy">
+                </div>
+            </div>
+        </section>
+
+        <section class="intro-section">
+            <div class="container">
+                <h2>Warum Spiele in den Workflow gehören</h2>
+                <p>Interaktive Szenarien machen abstrakte Qualitätskriterien greifbar. Unsere Games protokollieren Geschwindigkeit, Genauigkeit und Lokalisierungsgenauigkeit – und zeigen die gleiche Flash-Preview-Technologie wie in den Produktiv-Tools.</p>
+                <div class="benefits-grid">
+                    <article class="benefit-item">
+                        <h3>Visuelles Gedächtnis stärken</h3>
+                        <p>Erkennen Sie Unterschiede in Lichtstimmung, Produktdetails und Retusche, bevor Kunden sie bemerken.</p>
+                    </article>
+                    <article class="benefit-item">
+                        <h3>Lokalisierung absichern</h3>
+                        <p>Üben Sie, Übersetzungen, Verpackungstexte und Compliance-Symbole in mehreren Sprachen zu validieren.</p>
+                    </article>
+                    <article class="benefit-item">
+                        <h3>Barrierefreiheit verinnerlichen</h3>
+                        <p>Alt-Texte, Farbkontraste und beschreibende Captions werden durch Wiederholung selbstverständlich.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="memory-challenge" class="memory-challenge">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Flash Memory Challenge</h2>
+                    <p>Drehen Sie die Karten um, finden Sie passende Kreativassets und beachten Sie Metadaten-Hinweise. Je schneller Sie das Deck lösen, desto sicherer werden reale Kampagnen-Reviews.</p>
+                </div>
+                <div class="memory-dashboard">
+                    <div>
+                        <span class="label">Züge:</span>
+                        <span id="memory-moves">0</span>
+                    </div>
+                    <div>
+                        <span class="label">Treffer:</span>
+                        <span id="memory-matches">0</span>/8
+                    </div>
+                    <div>
+                        <button id="memory-reset" class="btn btn-secondary">Deck mischen</button>
+                    </div>
+                </div>
+                <div class="memory-grid" id="memory-grid" aria-live="polite"></div>
+                <p class="memory-note">Bildquellen stammen von Unsplash; Credits erscheinen nach erfolgreicher Paarung.</p>
+            </div>
+        </section>
+
+        <section id="quiz-lab" class="quiz-lab">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Image Intelligence Quiz</h2>
+                    <p>Analysieren Sie das Bild, beantworten Sie Qualitäts- oder Lokalisierungsfragen und erhalten Sie sofort Feedback, das Best Practices verstärkt.</p>
+                </div>
+                <div class="quiz-card" aria-live="polite">
+                    <img id="quiz-image" src="" alt="Bildquiz" loading="lazy">
+                    <div class="quiz-content">
+                        <h3 id="quiz-question"></h3>
+                        <div id="quiz-options" class="quiz-options"></div>
+                        <button id="quiz-next" class="btn btn-primary" disabled>Nächste Frage</button>
+                        <p id="quiz-feedback" class="quiz-feedback" aria-live="assertive"></p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="video-library">
+            <div class="container">
+                <h2>Hinter den Kulissen</h2>
+                <div class="video-grid">
+                    <article class="video-card">
+                        <iframe width="560" height="315" src="https://www.youtube.com/embed/RXkldGMuMp0" title="Flash Preview Sicherheitsmodelle" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                        <h3>KI-Modelle im Review</h3>
+                        <p>Erfahren Sie, wie sichere Modelle Anomalien markieren und unsere Spiele so lehrreich wie unterhaltsam machen.</p>
+                    </article>
+                    <article class="video-card">
+                        <iframe width="560" height="315" src="https://www.youtube.com/embed/bHb57wsLDRU" title="Lightroom Workflow" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                        <h3>Workflow-Inspiration</h3>
+                        <p>Profitieren Sie von Profi-Techniken, die schnelle Vorschau und Annotation in Alltagssituationen zeigen.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="cta-section">
+            <div class="container">
+                <div class="cta-content">
+                    <h2>Training in Ihren Sprint integrieren</h2>
+                    <p>Binden Sie diese Mini-Games in Onboarding, Weeklys oder QA-Phasen ein. Teams entwickeln scharfe Instinkte und erleben gleichzeitig echte Flash-Preview-Performance.</p>
+                    <div class="cta-buttons">
+                        <a href="/de/tutorials/" class="btn btn-primary btn-large">Weitere Übungen</a>
+                        <a href="/de/contact/" class="btn btn-secondary btn-large">Ergebnisse teilen</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <section class="footer-section">
+                    <h3>Flash Image Preview Labs</h3>
+                    <p>Interaktive Erfahrungen, die visuelle Qualitätskontrolle, Lokalisierung und Barrierefreiheit trainieren.</p>
+                </section>
+                <section class="footer-section">
+                    <h4>Mehr entdecken</h4>
+                    <ul>
+                        <li><a href="/de/tools/">Tool-Suite</a></li>
+                        <li><a href="/de/blog/">Insights Blog</a></li>
+                        <li><a href="/de/tutorials/">Tutorials</a></li>
+                        <li><a href="/de/support/">Support</a></li>
+                    </ul>
+                </section>
+                <section class="footer-section">
+                    <h4>Compliance</h4>
+                    <ul>
+                        <li><a href="/de/privacy-policy/">Datenschutz</a></li>
+                        <li><a href="/de/terms-of-service/">Nutzungsbedingungen</a></li>
+                        <li><a href="/de/cookie-policy/">Cookies</a></li>
+                        <li><a href="/de/disclaimer/">Haftungsausschluss</a></li>
+                    </ul>
+                </section>
+                <section class="footer-section">
+                    <h4>Kontakt</h4>
+                    <ul>
+                        <li><a href="/de/contact/">Kontaktformular</a></li>
+                        <li><a href="mailto:support@flashimagepreview.org">support@flashimagepreview.org</a></li>
+                        <li><a href="mailto:partnerships@flashimagepreview.org">partnerships@flashimagepreview.org</a></li>
+                    </ul>
+                </section>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 FlashImagePreview.org. Interaktive Trainings für mehrsprachige Flash-Preview-Teams.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="/assets/js/main.js"></script>
+    <script>
+    const memoryPairs = [
+        { id: 'camera-rig', src: 'https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=320&h=220&fit=crop', credit: 'Foto: Jakob Owens' },
+        { id: 'studio-light', src: 'https://images.unsplash.com/photo-1521120098171-43100bfe7e8c?w=320&h=220&fit=crop', credit: 'Foto: Kelly Sikkema' },
+        { id: 'editorial-team', src: 'https://images.unsplash.com/photo-1521737604893-d14cc237f11d?w=320&h=220&fit=crop', credit: 'Foto: Brooke Cagle' },
+        { id: 'architecture', src: 'https://images.unsplash.com/photo-1496307042754-b4aa456c4a2d?w=320&h=220&fit=crop', credit: 'Foto: Patrick Tomasso' },
+        { id: 'product-flatlay', src: 'https://images.unsplash.com/photo-1512436991641-6745cdb1723f?w=320&h=220&fit=crop', credit: 'Foto: Tyler van der Hoeven' },
+        { id: 'fashion-shoot', src: 'https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=320&h=220&fit=crop', credit: 'Foto: Joshua Rawson-Harris' },
+        { id: 'retouching-suite', src: 'https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=320&h=220&fit=crop', credit: 'Foto: Christopher Gower' },
+        { id: 'localisation', src: 'https://images.unsplash.com/photo-1529333166437-7750a6dd5a70?w=320&h=220&fit=crop', credit: 'Foto: Headway' }
+    ];
+
+    const grid = document.getElementById('memory-grid');
+    const movesCounter = document.getElementById('memory-moves');
+    const matchesCounter = document.getElementById('memory-matches');
+    const resetButton = document.getElementById('memory-reset');
+
+    let firstCard = null;
+    let secondCard = null;
+    let moves = 0;
+    let matches = 0;
+    let lockBoard = false;
+
+    function shuffle(array) {
+        for (let i = array.length - 1; i > 0; i--) {
+            const j = Math.floor(Math.random() * (i + 1));
+            [array[i], array[j]] = [array[j], array[i]];
+        }
+        return array;
+    }
+
+    function createCard(data, index) {
+        const button = document.createElement('button');
+        button.className = 'memory-card';
+        button.dataset.id = data.id;
+        button.dataset.credit = data.credit;
+        button.setAttribute('aria-label', `Karte ${index + 1}`);
+
+        const front = document.createElement('div');
+        front.className = 'card-face card-front';
+        front.textContent = '?';
+
+        const back = document.createElement('div');
+        back.className = 'card-face card-back';
+        back.innerHTML = `<img src="${data.src}" alt="${data.credit}"><span>${data.credit}</span>`;
+
+        button.appendChild(front);
+        button.appendChild(back);
+        button.addEventListener('click', () => handleCardClick(button));
+        return button;
+    }
+
+    function setupBoard() {
+        const cards = shuffle([...memoryPairs, ...memoryPairs]);
+        grid.innerHTML = '';
+        cards.forEach((card, index) => grid.appendChild(createCard(card, index)));
+        resetState();
+    }
+
+    function resetState() {
+        firstCard = null;
+        secondCard = null;
+        moves = 0;
+        matches = 0;
+        lockBoard = false;
+        movesCounter.textContent = moves;
+        matchesCounter.textContent = matches;
+        grid.querySelectorAll('.memory-card').forEach(card => {
+            card.disabled = false;
+            card.classList.remove('flipped', 'matched');
+        });
+    }
+
+    function handleCardClick(card) {
+        if (lockBoard || card === firstCard || card.classList.contains('matched')) {
+            return;
+        }
+        card.classList.add('flipped');
+        if (!firstCard) {
+            firstCard = card;
+            return;
+        }
+        secondCard = card;
+        moves++;
+        movesCounter.textContent = moves;
+        lockBoard = true;
+        if (firstCard.dataset.id === secondCard.dataset.id) {
+            firstCard.classList.add('matched');
+            secondCard.classList.add('matched');
+            firstCard.disabled = true;
+            secondCard.disabled = true;
+            matches++;
+            matchesCounter.textContent = matches;
+            resetSelection();
+        } else {
+            setTimeout(() => {
+                firstCard.classList.remove('flipped');
+                secondCard.classList.remove('flipped');
+                resetSelection();
+            }, 900);
+        }
+    }
+
+    function resetSelection() {
+        firstCard = null;
+        secondCard = null;
+        lockBoard = false;
+    }
+
+    resetButton.addEventListener('click', setupBoard);
+    setupBoard();
+
+    const quizData = [
+        {
+            image: 'https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=900&h=600&fit=crop',
+            question: 'Welche Lokalisierungsprüfung ist hier am wichtigsten?',
+            options: [
+                'Prüfen, ob übersetzte Verpackungstexte zum Markt passen.',
+                'Produktfarbe an regionale Palette anpassen.',
+                'Tiefenschärfe vollständig entfernen.'
+            ],
+            answer: 0,
+            explanation: 'Verpackungstexte enthalten oft rechtliche Angaben. Eine Prüfung verhindert Compliance-Probleme.'
+        },
+        {
+            image: 'https://images.unsplash.com/photo-1515378791036-0648a3ef77b2?w=900&h=600&fit=crop',
+            question: 'Welcher Schritt verbessert die Barrierefreiheit am meisten?',
+            options: [
+                'Aussagekräftigen Alt-Text hinzufügen.',
+                'Anzahl der Personen reduzieren.',
+                'Bild in Schwarzweiß umwandeln.'
+            ],
+            answer: 0,
+            explanation: 'Alt-Texte stellen sicher, dass Screenreader-Nutzende die Szene verstehen.'
+        },
+        {
+            image: 'https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=900&h=600&fit=crop',
+            question: 'Was sollten Sie vor Freigabe dieses Bildes prüfen?',
+            options: [
+                'Ob das Kameramodell zur Produktbeschreibung passt.',
+                'Ob der Hintergrund vollständig unscharf ist.',
+                'Ob der Fotograf aus dem Bild geschnitten werden sollte.'
+            ],
+            answer: 0,
+            explanation: 'Genauigkeit schafft Vertrauen. Stellen Sie sicher, dass Ausrüstung und Metadaten übereinstimmen.'
+        }
+    ];
+
+    const quizImage = document.getElementById('quiz-image');
+    const quizQuestion = document.getElementById('quiz-question');
+    const quizOptions = document.getElementById('quiz-options');
+    const quizNext = document.getElementById('quiz-next');
+    const quizFeedback = document.getElementById('quiz-feedback');
+    let quizIndex = 0;
+    let answered = false;
+
+    function loadQuizQuestion(index) {
+        const data = quizData[index];
+        quizImage.src = data.image;
+        quizQuestion.textContent = data.question;
+        quizOptions.innerHTML = '';
+        quizFeedback.textContent = '';
+        quizNext.disabled = true;
+        answered = false;
+        data.options.forEach((option, i) => {
+            const button = document.createElement('button');
+            button.className = 'quiz-option';
+            button.type = 'button';
+            button.textContent = option;
+            button.addEventListener('click', () => handleQuizAnswer(button, i === data.answer, data.explanation));
+            quizOptions.appendChild(button);
+        });
+    }
+
+    function handleQuizAnswer(button, correct, explanation) {
+        if (answered) return;
+        answered = true;
+        Array.from(quizOptions.children).forEach(btn => btn.disabled = true);
+        if (correct) {
+            button.classList.add('correct');
+            quizFeedback.textContent = `Richtig: ${explanation}`;
+        } else {
+            button.classList.add('incorrect');
+            quizFeedback.textContent = `Hinweis: ${explanation}`;
+        }
+        quizNext.disabled = false;
+    }
+
+    quizNext.addEventListener('click', () => {
+        quizIndex = (quizIndex + 1) % quizData.length;
+        loadQuizQuestion(quizIndex);
+    });
+
+    loadQuizQuestion(quizIndex);
+    </script>
+</body>
+</html>

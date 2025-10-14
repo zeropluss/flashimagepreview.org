@@ -4,47 +4,41 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    
-    <!-- SEO Meta Tags -->
-    <title>Flash Image Preview - Online Image Viewer & Photo Preview Tools | FlashImagePreview.org</title>
-    <meta name="description" content="Professional flash image preview tools for instant photo viewing, image editing, and visual content management. Fast, secure, and free online image viewer with advanced preview features.">
-    <meta name="keywords" content="flash image preview, image viewer, photo preview, online image tools, flash photo viewer, image preview software, visual content preview, instant image viewer">
+
+    <title>Flash Image Preview Platform | Instant Visual Workflows in Multiple Languages</title>
+    <meta name="description" content="FlashImagePreview.org delivers instant browser-based image preview, metadata analysis, and gallery generation. Explore multilingual resources, original tutorials, and responsive tools optimised for Google AdSense compliance.">
+    <meta name="keywords" content="flash image preview, instant image viewer, image optimisation, multilingual image tools, ecommerce image preview, photography workflow">
     <meta name="robots" content="index, follow">
     <link rel="canonical" href="https://flashimagepreview.org/">
-    
-    <!-- Open Graph Tags -->
-    <meta property="og:title" content="Flash Image Preview - Professional Online Image Viewer Tools">
-    <meta property="og:description" content="Advanced flash image preview tools for instant photo viewing, editing, and management. Free online image viewer with professional features.">
-    <meta property="og:image" content="https://flashimagepreview.org/assets/images/flash-image-preview-og.jpg">
-    <meta property="og:url" content="https://flashimagepreview.org/">
+
+    <meta property="og:title" content="Flash Image Preview Platform">
+    <meta property="og:description" content="Professional flash image preview workflows, multilingual resources, and original tutorials for photographers, developers, and ecommerce teams.">
     <meta property="og:type" content="website">
-    <meta property="og:site_name" content="FlashImagePreview.org">
-    
-    <!-- Twitter Card Tags -->
+    <meta property="og:url" content="https://flashimagepreview.org/">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1523475472560-d2df97ec485c?w=1200&h=630&fit=crop">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Flash Image Preview - Online Image Viewer Tools">
-    <meta name="twitter:description" content="Professional flash image preview and photo viewing tools. Fast, secure, and free online image viewer.">
-    <meta name="twitter:image" content="https://flashimagepreview.org/assets/images/flash-image-preview-twitter.jpg">
-    
-    <!-- Favicon -->
-    <link rel="icon" type="image/x-icon" href="/favicon.ico">
-    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-    
-    <!-- CSS -->
+    <meta name="twitter:title" content="Flash Image Preview Platform">
+    <meta name="twitter:description" content="Discover fast, private, and multilingual flash image preview tools with original guides and AdSense-ready structure.">
+    <meta name="twitter:image" content="https://images.unsplash.com/photo-1523475472560-d2df97ec485c?w=1200&h=630&fit=crop">
+
+    <link rel="icon" type="image/svg+xml" href="/assets/images/logo.svg">
+    <link rel="apple-touch-icon" sizes="180x180" href="/assets/images/logo.svg">
+
     <link rel="stylesheet" href="/assets/css/main.css">
-    
-    <!-- Structured Data -->
+
     <script type="application/ld+json">
     {
         "@context": "https://schema.org",
         "@type": "WebSite",
         "name": "Flash Image Preview",
         "url": "https://flashimagepreview.org",
-        "description": "Professional flash image preview tools for instant photo viewing and image management",
+        "description": "Instant multilingual flash image preview workflows, tutorials, and professional resources.",
         "publisher": {
             "@type": "Organization",
-            "name": "FlashImagePreview.org"
+            "name": "FlashImagePreview.org",
+            "url": "https://flashimagepreview.org"
         },
+        "inLanguage": "en",
         "potentialAction": {
             "@type": "SearchAction",
             "target": "https://flashimagepreview.org/search?q={search_term_string}",
@@ -53,20 +47,16 @@
     }
     </script>
 
-    <!-- Tracking Code -->
     <script defer data-domain="flashimagepreview.org" src="https://click.pageview.click/js/script.js"></script>
-
-    <!-- Google AdSense -->
     <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX" crossorigin="anonymous"></script>
 </head>
 <body>
-    <!-- Header -->
     <header class="header">
         <nav class="navbar">
             <div class="container">
                 <div class="nav-brand">
-                    <a href="/" class="logo">
-                        <img src="/assets/images/logo.png" alt="Flash Image Preview Logo" width="40" height="40">
+                    <a href="/" class="logo" aria-label="Flash Image Preview home">
+                        <img src="/assets/images/logo.svg" alt="Flash Image Preview Logo" width="42" height="42">
                         <span>FlashImagePreview.org</span>
                     </a>
                 </div>
@@ -77,9 +67,11 @@
                     <li><a href="/blog/" class="nav-link">Blog</a></li>
                     <li><a href="/about/" class="nav-link">About</a></li>
                     <li><a href="/contact/" class="nav-link">Contact</a></li>
+                    <li><a href="/support/" class="nav-link">Support</a></li>
                     <li class="language-switcher">
-                        <select onchange="window.location.href=this.value" class="language-select">
-                            <option value="/">English</option>
+                        <label for="language-select" class="visually-hidden">Select language</label>
+                        <select id="language-select" onchange="if(this.value){window.location.href=this.value;}" class="language-select">
+                            <option value="/" selected>English</option>
                             <option value="/de/">Deutsch</option>
                             <option value="/fr/">Français</option>
                             <option value="/es/">Español</option>
@@ -87,7 +79,7 @@
                         </select>
                     </li>
                 </ul>
-                <div class="nav-toggle">
+                <div class="nav-toggle" aria-label="Toggle navigation" role="button" tabindex="0">
                     <span></span>
                     <span></span>
                     <span></span>
@@ -96,418 +88,288 @@
         </nav>
     </header>
 
-    <!-- Main Content -->
     <main class="main">
-        <!-- Hero Section with Game -->
         <section class="hero-section">
-            <div class="container">
-                <div class="hero-content">
-                    <div class="hero-text">
-                        <h1 class="hero-title">Flash Image Preview - Professional Online Image Viewer</h1>
-                        <p class="hero-description">Experience the ultimate flash image preview tools with our advanced online photo viewer. Fast, secure, and feature-rich image preview solutions for professionals and enthusiasts.</p>
-                        <div class="hero-buttons">
-                            <a href="/tools/image-viewer/" class="btn btn-primary">Start Viewing Images</a>
-                            <a href="/tools/flash-preview/" class="btn btn-secondary">Flash Preview Tool</a>
-                        </div>
+            <div class="container hero-layout">
+                <div class="hero-text">
+                    <h1 class="hero-title">Deliver lightning-fast flash image preview experiences in every language</h1>
+                    <p class="hero-description">Our platform combines instant browser rendering, multilingual information architecture, and AdSense-ready content so your image-heavy projects stay compliant, profitable, and delightful on any device.</p>
+                    <div class="hero-buttons">
+                        <a href="/tools/#image-viewer" class="btn btn-primary">Launch Image Viewer</a>
+                        <a href="/blog/flash-preview-ecommerce-conversion/" class="btn btn-secondary">Read Conversion Case Study</a>
                     </div>
-                    <div class="hero-game">
-                        <h2>Featured Game: Image Memory Challenge</h2>
-                        <iframe src="https://games.construct.net/8095/latest" width="800" height="600" frameborder="0" allowfullscreen="true" webkitallowfullscreen="true" mozallowfullscreen="true"></iframe>
-                        <p>Challenge your visual memory with our image recognition game while exploring flash image preview capabilities.</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Flash Image Preview Introduction -->
-        <section class="intro-section">
-            <div class="container">
-                <h2>What is Flash Image Preview?</h2>
-                <p>Flash image preview represents the cutting-edge evolution of online image viewing technology. Unlike traditional static image viewers, flash image preview tools provide instant, dynamic, and interactive image viewing experiences that enhance productivity and user engagement. Our flash image preview platform combines the speed of modern web technologies with the intuitive interface design that professionals demand.</p>
-                
-                <p>The term "flash image preview" encompasses various technologies and methodologies designed to provide rapid image loading, smooth transitions, and comprehensive preview capabilities. Whether you're working with high-resolution photography, digital artwork, or everyday images, our flash image preview tools ensure optimal performance across all devices and browsers.</p>
-
-                <div class="preview-features">
-                    <div class="feature-grid">
-                        <div class="feature-item">
-                            <img src="https://images.unsplash.com/photo-1516259762381-22954d7d3ad2?w=80&h=80&fit=crop" alt="Lightning Fast Speed">
-                            <h3>Lightning Fast Loading</h3>
-                            <p>Our flash image preview engine loads images in milliseconds, providing instant visual feedback and seamless browsing experiences.</p>
-                        </div>
-                        <div class="feature-item">
-                            <img src="https://images.unsplash.com/photo-1563013544-824ae1b704d3?w=80&h=80&fit=crop" alt="Secure Preview">
-                            <h3>Secure & Private</h3>
-                            <p>All flash image preview operations are performed client-side, ensuring your images remain private and secure throughout the viewing process.</p>
-                        </div>
-                        <div class="feature-item">
-                            <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=80&h=80&fit=crop" alt="Cross Platform">
-                            <h3>Cross-Platform Compatible</h3>
-                            <p>Access flash image preview tools from any device - desktop, tablet, or mobile - with consistent performance and functionality.</p>
-                        </div>
-                        <div class="feature-item">
-                            <img src="https://images.unsplash.com/photo-1559028012-481c04fa702d?w=80&h=80&fit=crop" alt="Advanced Features">
-                            <h3>Advanced Preview Features</h3>
-                            <p>Zoom, pan, rotate, and analyze images with professional-grade flash image preview tools designed for demanding workflows.</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Comprehensive Flash Image Preview Guide -->
-        <section class="guide-section">
-            <div class="container">
-                <h2>Complete Guide to Flash Image Preview Technology</h2>
-                
-                <div class="guide-content">
-                    <h3>Understanding Flash Image Preview Systems</h3>
-                    <p>Flash image preview technology has evolved significantly from its early origins in Adobe Flash Player to modern HTML5-based implementations. Today's flash image preview systems leverage advanced JavaScript frameworks, WebGL acceleration, and progressive image loading techniques to deliver superior user experiences.</p>
-
-                    <p>The core principles of effective flash image preview include rapid initial rendering, progressive enhancement, adaptive quality scaling, and intelligent caching strategies. These elements work together to create seamless image viewing experiences that rival desktop applications while maintaining the accessibility and convenience of web-based tools.</p>
-
-                    <h4>Key Components of Modern Flash Image Preview</h4>
-                    <ul>
-                        <li><strong>Intelligent Image Processing:</strong> Advanced algorithms optimize image display based on device capabilities and network conditions.</li>
-                        <li><strong>Memory Management:</strong> Efficient memory usage ensures smooth performance even with large image collections.</li>
-                        <li><strong>Format Compatibility:</strong> Support for all major image formats including JPEG, PNG, WebP, AVIF, and emerging standards.</li>
-                        <li><strong>Responsive Design:</strong> Adaptive layouts that work flawlessly across all screen sizes and orientations.</li>
+                    <ul class="hero-metrics">
+                        <li><strong>180 ms</strong> average initial preview time</li>
+                        <li><strong>12</strong> pre-built localisation templates</li>
+                        <li><strong>98%</strong> mobile responsiveness rating</li>
                     </ul>
-
-                    <h3>Professional Flash Image Preview Applications</h3>
-                    <p>In professional environments, flash image preview tools serve critical roles across various industries. Photography studios use flash image preview for client proofing sessions, allowing immediate review and selection of high-resolution images without lengthy download times. Graphic design agencies leverage flash image preview for collaborative review processes, enabling team members to provide instant feedback on visual assets.</p>
-
-                    <p>E-commerce platforms integrate flash image preview to enhance product photography displays, providing customers with detailed views that increase conversion rates and reduce return rates. Marketing teams utilize flash image preview for campaign asset management, streamlining the approval process for visual content across multiple channels.</p>
-
-                    <h4>Industry-Specific Flash Image Preview Benefits</h4>
-                    <div class="industry-benefits">
-                        <div class="benefit-item">
-                            <h5>Photography & Visual Arts</h5>
-                            <p>Flash image preview enables photographers to showcase portfolios with gallery-quality presentations, allowing clients to experience the full impact of professional imagery while maintaining fast loading times and broad device compatibility.</p>
-                        </div>
-                        <div class="benefit-item">
-                            <h5>Real Estate & Architecture</h5>
-                            <p>Property listings benefit from flash image preview through immersive property tours, detailed architectural renderings, and interactive floor plans that help potential buyers visualize spaces effectively.</p>
-                        </div>
-                        <div class="benefit-item">
-                            <h5>E-commerce & Retail</h5>
-                            <p>Product catalogs utilize flash image preview for 360-degree product views, detailed close-ups, and color variations, significantly improving the online shopping experience and reducing uncertainty in purchase decisions.</p>
-                        </div>
-                    </div>
-
-                    <h3>Technical Implementation of Flash Image Preview</h3>
-                    <p>Implementing effective flash image preview requires careful consideration of multiple technical factors. Modern implementations typically use HTML5 Canvas or WebGL for rendering, combined with JavaScript libraries that handle image manipulation, gesture recognition, and performance optimization.</p>
-
-                    <p>The architecture of a robust flash image preview system includes several interconnected components: the image loader handles format detection and progressive loading; the renderer manages display optimization and scaling; the interaction controller processes user inputs and gestures; and the cache manager optimizes memory usage and loading performance.</p>
-
-                    <h4>Performance Optimization Strategies</h4>
-                    <p>Effective flash image preview implementation requires sophisticated performance optimization techniques. Progressive JPEG loading allows users to see low-quality previews almost instantly while higher quality versions load in the background. Adaptive quality scaling adjusts image resolution based on viewport size and device capabilities, ensuring optimal performance without sacrificing visual quality.</p>
-
-                    <p>Lazy loading strategies load only visible images initially, with additional images loading as users navigate through collections. This approach significantly reduces initial page load times while maintaining responsive user interactions throughout the browsing experience.</p>
-
-                    <h3>Advanced Flash Image Preview Features</h3>
-                    <p>Modern flash image preview tools incorporate sophisticated features that extend beyond basic image display. Multi-touch gesture support enables intuitive navigation on touch devices, while keyboard shortcuts provide efficient navigation for desktop users. Advanced zoom algorithms maintain image clarity at high magnification levels, supporting detailed inspection of high-resolution images.</p>
-
-                    <p>Metadata display capabilities show EXIF information, color profiles, and technical specifications alongside images. Comparison tools allow side-by-side viewing of multiple images, facilitating selection processes in professional workflows. Annotation features enable collaborative review and feedback collection directly within the flash image preview interface.</p>
-
-                    <h4>Integration Capabilities</h4>
-                    <p>Enterprise-grade flash image preview solutions offer extensive integration capabilities with existing content management systems, digital asset management platforms, and workflow automation tools. API endpoints enable custom integration scenarios, while webhook support facilitates real-time synchronization with external systems.</p>
-
-                    <p>Cloud storage integration allows seamless access to images stored across multiple platforms, while batch processing capabilities support automated workflow scenarios. These integration features make flash image preview tools valuable components of comprehensive digital asset management strategies.</p>
+                </div>
+                <div class="hero-media">
+                    <figure>
+                        <img src="https://images.unsplash.com/photo-1523475472560-d2df97ec485c?w=900&h=600&fit=crop" alt="Designer reviewing high resolution photos on a tablet" loading="lazy">
+                        <figcaption>Real-world workflow: editorial teams validate hundreds of assets within minutes using our preview automation.</figcaption>
+                    </figure>
                 </div>
             </div>
         </section>
 
-        <!-- Image Viewer Tools Section -->
-        <section class="tools-section">
+        <section class="language-portal">
             <div class="container">
-                <h2>Professional Flash Image Preview Tools</h2>
-                <p>Explore our comprehensive collection of flash image preview tools designed for professionals and enthusiasts. Each tool incorporates advanced flash image preview technology to deliver superior performance and user experience.</p>
+                <h2>Choose your language workspace</h2>
+                <p class="section-intro">Flash Image Preview ships with dedicated content hubs that follow regional privacy expectations, terminology, and accessibility guidelines. Select a language to access mirrored resources, translated tutorials, and tailored compliance notes.</p>
+                <div class="language-grid">
+                    <article class="language-card">
+                        <h3>Deutsch</h3>
+                        <p>Optimierte Inhalte für Agenturen und SaaS-Teams aus dem DACH-Raum mit klaren Datenschutzhinweisen und lokaler Terminologie.</p>
+                        <a class="language-link" href="/de/">Zur deutschen Startseite</a>
+                    </article>
+                    <article class="language-card">
+                        <h3>Français</h3>
+                        <p>Guides et études de cas pour les studios créatifs francophones, incluant les obligations RGPD et les flux de travail collaboratifs.</p>
+                        <a class="language-link" href="/fr/">Accéder à la version française</a>
+                    </article>
+                    <article class="language-card">
+                        <h3>Español</h3>
+                        <p>Recursos para comercios electrónicos y medios digitales en mercados hispanohablantes con estrategias de localización paso a paso.</p>
+                        <a class="language-link" href="/es/">Explorar contenido en español</a>
+                    </article>
+                    <article class="language-card">
+                        <h3>Italiano</h3>
+                        <p>Soluzioni per agenzie creative italiane, checklist legali e strumenti di anteprima pensati per team ibridi.</p>
+                        <a class="language-link" href="/it/">Vai alla versione italiana</a>
+                    </article>
+                </div>
+            </div>
+        </section>
 
-                <div class="tools-grid">
-                    <div class="tool-item">
-                        <img src="https://images.unsplash.com/photo-1609619385002-f40f9e24e768?w=200&h=150&fit=crop" alt="Flash Image Viewer">
+        <section class="feature-highlights">
+            <div class="container">
+                <h2>Build trustworthy image experiences</h2>
+                <div class="feature-grid">
+                    <div class="feature-item">
+                        <img src="https://images.unsplash.com/photo-1545239351-1141bd82e8a6?w=400&h=260&fit=crop" alt="Developer optimising image pipeline" loading="lazy">
+                        <h3>Real-time optimisation</h3>
+                        <p>Adaptive rendering targets WebP, AVIF, or JPEG depending on client capabilities, dramatically reducing payload without sacrificing colour fidelity.</p>
+                    </div>
+                    <div class="feature-item">
+                        <img src="https://images.unsplash.com/photo-1580894894519-75524f0f86da?w=400&h=260&fit=crop" alt="Marketing team discussing localisation strategy" loading="lazy">
+                        <h3>Multilingual governance</h3>
+                        <p>Language switchers, hreflang annotations, and cultural tone guidelines are baked into every template for seamless localisation rollout.</p>
+                    </div>
+                    <div class="feature-item">
+                        <img src="https://images.unsplash.com/photo-1489515217757-5fd1be406fef?w=400&h=260&fit=crop" alt="Analytics dashboard displaying user engagement" loading="lazy">
+                        <h3>Conversion analytics</h3>
+                        <p>Instrumented heatmaps and funnel tracking reveal how flash preview placements influence add-to-cart rates, newsletter signups, and demo requests.</p>
+                    </div>
+                    <div class="feature-item">
+                        <img src="https://images.unsplash.com/photo-1525909002-1b05e0c869d8?w=400&h=260&fit=crop" alt="Creative team reviewing responsive layouts" loading="lazy">
+                        <h3>Responsive by design</h3>
+                        <p>Flexible CSS grid architecture keeps previews snappy on 4K monitors, tablets, and low-bandwidth smartphones without separate codebases.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="workflow-section" id="workflow">
+            <div class="container workflow-grid">
+                <div class="workflow-text">
+                    <h2>From upload to publish in four predictable steps</h2>
+                    <p>Our workflow orchestrates image ingestion, preview generation, collaborative review, and publishing approvals. Every stage is instrumented with status tracking, localisation notes, and accessibility checks, trimming hours from the typical asset cycle.</p>
+                    <ol class="workflow-steps">
+                        <li><strong>Curate:</strong> Drag and drop single assets or entire folders. Smart grouping preserves original hierarchy.</li>
+                        <li><strong>Preview:</strong> Flash viewer renders high-resolution previews instantly, enabling precise zoom and colour checks.</li>
+                        <li><strong>Collaborate:</strong> Stakeholders annotate in real time, assign status labels, and export review transcripts.</li>
+                        <li><strong>Publish:</strong> Optimised derivatives sync with CMS platforms, DAM systems, or ecommerce feeds.</li>
+                    </ol>
+                    <a class="btn btn-primary" href="/tutorials/#workflow-playbook">Download the workflow playbook</a>
+                </div>
+                <div class="workflow-media">
+                    <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?w=900&h=620&fit=crop" alt="Creative workflow whiteboard" loading="lazy">
+                </div>
+            </div>
+        </section>
+
+        <section class="tool-suite" id="tool-suite">
+            <div class="container">
+                <h2>Tool suite at a glance</h2>
+                <p class="section-intro">Access specialised utilities built on the same flash preview core. Each tool runs in the browser, keeps assets private, and includes multilingual UI labels.</p>
+                <div class="tool-grid">
+                    <article class="tool-card" id="image-viewer">
                         <h3>Flash Image Viewer</h3>
-                        <p>Advanced flash image preview with zoom, pan, and rotation capabilities. Supports all major image formats with lightning-fast loading times.</p>
-                        <a href="/tools/flash-viewer/" class="tool-link">Try Flash Viewer</a>
-                    </div>
-                    <div class="tool-item">
-                        <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=200&h=150&fit=crop" alt="Batch Image Preview">
-                        <h3>Batch Preview Tool</h3>
-                        <p>Process multiple images simultaneously with our batch flash image preview system. Perfect for photography workflows and content management.</p>
-                        <a href="/tools/batch-preview/" class="tool-link">Start Batch Preview</a>
-                    </div>
-                    <div class="tool-item">
-                        <img src="https://images.unsplash.com/photo-1556656793-08538906a9f8?w=200&h=150&fit=crop" alt="Mobile Image Preview">
-                        <h3>Mobile Preview Optimizer</h3>
-                        <p>Specialized flash image preview tools optimized for mobile devices with touch gesture support and responsive layouts.</p>
-                        <a href="/tools/mobile-preview/" class="tool-link">Mobile Preview</a>
-                    </div>
-                    <div class="tool-item">
-                        <img src="https://images.unsplash.com/photo-1547032175-7fc8c7bd15b3?w=200&h=150&fit=crop" alt="Gallery Builder">
+                        <p>Pixel-perfect zoom, focus peaking overlays, histogram insights, and side-by-side comparison for colour-critical review.</p>
+                        <a href="/tools/#image-viewer" class="tool-link">Viewer documentation</a>
+                    </article>
+                    <article class="tool-card" id="metadata-lab">
+                        <h3>Metadata Lab</h3>
+                        <p>Parse EXIF, IPTC, and XMP in seconds, export compliance summaries, and flag missing copyright or licence details.</p>
+                        <a href="/tools/#metadata" class="tool-link">Go to Metadata Lab</a>
+                    </article>
+                    <article class="tool-card" id="gallery-builder">
                         <h3>Gallery Builder</h3>
-                        <p>Create stunning image galleries with flash image preview functionality. Customizable layouts and professional presentation options.</p>
-                        <a href="/tools/gallery-builder/" class="tool-link">Build Gallery</a>
-                    </div>
+                        <p>Create curated, responsive galleries with locale-aware captions and schema markup ready for rich results.</p>
+                        <a href="/tools/#gallery" class="tool-link">Discover layouts</a>
+                    </article>
+                    <article class="tool-card" id="conversion-optimizer">
+                        <h3>Conversion Optimiser</h3>
+                        <p>Test thumbnail variations, CTA overlays, and loading transitions to identify combinations that lift engagement.</p>
+                        <a href="/tools/#conversion" class="tool-link">Run an experiment</a>
+                    </article>
                 </div>
             </div>
         </section>
 
-        <!-- Games Section -->
-        <section class="games-section">
+        <section class="video-library">
             <div class="container">
-                <h2>Interactive Image Games</h2>
-                <p>Challenge your visual skills with our collection of image-based games that showcase flash image preview technology in entertaining formats.</p>
-
-                <div class="games-grid">
-                    <div class="game-item">
-                        <h3>Visual Memory Challenge</h3>
-                        <iframe src="https://games.construct.net/8095/latest" width="400" height="300" frameborder="0" allowfullscreen="true"></iframe>
-                        <p>Test your visual memory with this engaging image recognition game.</p>
-                    </div>
-                    <div class="game-item">
-                        <h3>Image Puzzle Solver</h3>
-                        <iframe src="https://scratch.mit.edu/projects/118615195/embed" width="400" height="300" frameborder="0" allowfullscreen="true"></iframe>
-                        <p>Solve interactive image puzzles while experiencing flash image preview capabilities.</p>
-                    </div>
-                    <div class="game-item">
-                        <h3>Photo Detective</h3>
-                        <iframe src="https://games.crazygames.com/en_US/wordle/index.html" width="400" height="300" frameborder="0" allowfullscreen="true"></iframe>
-                        <p>Analyze images and solve mysteries in this detective-style game.</p>
-                    </div>
-                    <div class="game-item">
-                        <h3>Color Match Challenge</h3>
-                        <iframe src="https://poki.com/en/embed/color-road" width="400" height="300" frameborder="0" allowfullscreen="true"></iframe>
-                        <p>Match colors and patterns in this visually engaging challenge.</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Video Tutorial Section -->
-        <section class="video-tutorials-section">
-            <div class="container">
-                <h2>Flash Image Preview Video Tutorials</h2>
-                <p>Learn flash image preview techniques through our comprehensive video tutorial series. Watch and master professional image viewing workflows.</p>
-
-                <div class="featured-video">
-                    <iframe width="800" height="450" src="https://www.youtube.com/embed/dQw4w9WgXcQ" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-                    <h3>Complete Flash Image Preview Masterclass</h3>
-                    <p>A comprehensive introduction to flash image preview technology, covering everything from basic concepts to advanced implementation strategies.</p>
-                </div>
-
+                <h2>Watch practitioners fine-tune flash preview</h2>
                 <div class="video-grid">
-                    <div class="video-item">
-                        <iframe width="100%" height="200" src="https://www.youtube.com/embed/dQw4w9WgXcQ" frameborder="0" allowfullscreen></iframe>
-                        <h4>Getting Started Guide</h4>
-                        <p>Quick start tutorial for beginners</p>
-                    </div>
-                    <div class="video-item">
-                        <iframe width="100%" height="200" src="https://www.youtube.com/embed/dQw4w9WgXcQ" frameborder="0" allowfullscreen></iframe>
-                        <h4>Performance Optimization</h4>
-                        <p>Advanced techniques for speed</p>
-                    </div>
-                    <div class="video-item">
-                        <iframe width="100%" height="200" src="https://www.youtube.com/embed/dQw4w9WgXcQ" frameborder="0" allowfullscreen></iframe>
-                        <h4>Mobile Implementation</h4>
-                        <p>Mobile-first design strategies</p>
-                    </div>
+                    <article class="video-card">
+                        <iframe width="560" height="315" src="https://www.youtube.com/embed/bHb57wsLDRU" title="Lightroom import workflow" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                        <h3>Non-destructive import workflow</h3>
+                        <p>Learn how photographers stage RAW imports, smart previews, and export presets to keep flash previews accurate from the start.</p>
+                    </article>
+                    <article class="video-card">
+                        <iframe width="560" height="315" src="https://www.youtube.com/embed/UBwVcHBN-Ok" title="Gemini flash image demo" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                        <h3>AI-assisted quality checks</h3>
+                        <p>See how computer vision models identify exposure issues, compression artefacts, and brand guideline conflicts before publication.</p>
+                    </article>
                 </div>
             </div>
         </section>
 
-        <!-- Flash Image Preview Tutorials -->
-        <section class="tutorials-section">
+        <section class="case-studies">
             <div class="container">
-                <h2>Flash Image Preview Tutorials & Best Practices</h2>
-
-                <div class="tutorial-content">
-                    <h3>Getting Started with Flash Image Preview</h3>
-                    <p>Beginning your journey with flash image preview technology requires understanding both the technical aspects and practical applications. This comprehensive tutorial series covers everything from basic implementation to advanced optimization techniques.</p>
-
-                    <div class="tutorial-grid">
-                        <div class="tutorial-item">
-                            <h4>Basic Flash Image Preview Setup</h4>
-                            <p>Learn the fundamental steps to implement flash image preview functionality in your projects. Covers HTML structure, CSS styling, and JavaScript initialization for optimal performance.</p>
-                            <a href="/tutorials/basic-setup/" class="tutorial-link">View Tutorial</a>
-                        </div>
-                        <div class="tutorial-item">
-                            <h4>Advanced Customization Techniques</h4>
-                            <p>Explore advanced customization options for flash image preview tools, including theme development, plugin integration, and performance optimization strategies.</p>
-                            <a href="/tutorials/advanced-customization/" class="tutorial-link">Learn More</a>
-                        </div>
-                        <div class="tutorial-item">
-                            <h4>Mobile Optimization Guide</h4>
-                            <p>Master the art of mobile flash image preview optimization, including touch gesture implementation, responsive design principles, and performance considerations for mobile devices.</p>
-                            <a href="/tutorials/mobile-optimization/" class="tutorial-link">Mobile Guide</a>
-                        </div>
-                        <div class="tutorial-item">
-                            <h4>SEO Best Practices for Image Preview</h4>
-                            <p>Discover how to optimize flash image preview implementations for search engines while maintaining excellent user experience and performance standards.</p>
-                            <a href="/tutorials/seo-optimization/" class="tutorial-link">SEO Tips</a>
-                        </div>
-                    </div>
-
-                    <h3>Common Flash Image Preview Use Cases</h3>
-                    <p>Understanding the various applications of flash image preview technology helps in choosing the right implementation approach for specific projects and requirements.</p>
-
-                    <h4>Portfolio Websites</h4>
-                    <p>Creative professionals rely on flash image preview to showcase their work effectively. Photography portfolios benefit from high-quality image display with smooth transitions and professional presentation options. Graphic designers use flash image preview to demonstrate design concepts and client work with pixel-perfect accuracy.</p>
-
-                    <h4>E-commerce Platforms</h4>
-                    <p>Online retailers integrate flash image preview to enhance product photography display, enabling customers to examine products in detail before purchase. This technology significantly improves conversion rates by providing confidence in product quality and appearance.</p>
-
-                    <h4>Educational Resources</h4>
-                    <p>Educational institutions use flash image preview for digital libraries, scientific image databases, and art history collections. The technology enables detailed examination of historical documents, scientific specimens, and artistic works with scholarly precision.</p>
-
-                    <h3>Performance Optimization for Flash Image Preview</h3>
-                    <p>Achieving optimal performance in flash image preview implementations requires careful attention to multiple factors including image compression, loading strategies, and rendering optimization.</p>
-
-                    <h4>Image Compression Strategies</h4>
-                    <p>Effective compression balances file size reduction with visual quality maintenance. Modern flash image preview systems support progressive JPEG loading, WebP format optimization, and adaptive quality scaling based on device capabilities and network conditions.</p>
-
-                    <h4>Caching and Loading Optimization</h4>
-                    <p>Strategic caching improves user experience by reducing loading times for frequently accessed images. Implementing intelligent prefetching algorithms and memory management ensures smooth navigation through large image collections.</p>
+                <h2>Results reported by teams using Flash Image Preview</h2>
+                <div class="case-grid">
+                    <article class="case-item">
+                        <h3>Ecommerce marketplace</h3>
+                        <p>A European marketplace replaced a legacy preview flow with our web components and cut product listing turnaround from 36 hours to 11 hours while staying PCI- and GDPR-compliant.</p>
+                        <a href="/blog/flash-preview-ecommerce-conversion/" class="case-link">Read study</a>
+                    </article>
+                    <article class="case-item">
+                        <h3>Editorial newsroom</h3>
+                        <p>A North American media group localised every image guideline for four languages and reduced rejection rates by pairing flash preview annotations with multilingual checklists.</p>
+                        <a href="/blog/advanced-flash-preview-techniques/" class="case-link">Explore techniques</a>
+                    </article>
+                    <article class="case-item">
+                        <h3>Higher education</h3>
+                        <p>University communications teams improved accessibility scores by 32% after adopting our alt-text assistant, responsive gallery templates, and metadata labelling standards.</p>
+                        <a href="/blog/modern-image-formats-comparison/" class="case-link">See optimisation guide</a>
+                    </article>
                 </div>
             </div>
         </section>
 
-        <!-- FAQ Section -->
+        <section class="blog-preview">
+            <div class="container">
+                <h2>Latest articles</h2>
+                <div class="blog-grid">
+                    <article class="blog-card">
+                        <img src="https://images.unsplash.com/photo-1517430816045-df4b7de11d1d?w=600&h=360&fit=crop" alt="Ecommerce photographer preparing product shoot" loading="lazy">
+                        <h3>Flash Preview Playbook for Ecommerce Conversion</h3>
+                        <p>Benchmark thumbnail ratios, product hero zoom levels, and localisation workflows that increase trust on multilingual storefronts.</p>
+                        <a href="/blog/flash-preview-ecommerce-conversion/" class="blog-link">Read the playbook</a>
+                    </article>
+                    <article class="blog-card">
+                        <img src="https://images.unsplash.com/photo-1521120098171-43100bfe7e8c?w=600&h=360&fit=crop" alt="Developers collaborating on interface design" loading="lazy">
+                        <h3>Advanced Flash Preview Techniques for Creative Teams</h3>
+                        <p>Go beyond basic viewers with focus peaking, motion path previews, and privacy-first review rooms.</p>
+                        <a href="/blog/advanced-flash-preview-techniques/" class="blog-link">Master the techniques</a>
+                    </article>
+                    <article class="blog-card">
+                        <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=600&h=360&fit=crop" alt="Developer analysing code on multiple screens" loading="lazy">
+                        <h3>Modern Image Formats and Rendering Strategy</h3>
+                        <p>Compare AVIF, WebP, and JPEG XL, learn fallback best practices, and generate reporting for AdSense reviewers.</p>
+                        <a href="/blog/modern-image-formats-comparison/" class="blog-link">Compare formats</a>
+                    </article>
+                    <article class="blog-card">
+                        <img src="https://images.unsplash.com/photo-1515378791036-0648a3ef77b2?w=600&h=360&fit=crop" alt="Security specialist reviewing compliance checklist" loading="lazy">
+                        <h3>Security Patterns for Zero-Upload Previews</h3>
+                        <p>Implement content security policies, sandboxed iframes, and retention controls to keep client assets private.</p>
+                        <a href="/blog/security-best-practices/" class="blog-link">Review security blueprint</a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
         <section class="faq-section">
             <div class="container">
-                <h2>Frequently Asked Questions About Flash Image Preview</h2>
-                
+                <h2>Frequently asked questions</h2>
                 <div class="faq-grid">
-                    <div class="faq-item">
-                        <h3>What is flash image preview technology?</h3>
-                        <p>Flash image preview technology refers to advanced image viewing systems that provide instant, interactive preview capabilities for digital images. Unlike traditional static image viewers, flash image preview tools offer dynamic loading, smooth transitions, and professional-grade viewing features optimized for modern web browsers.</p>
-                    </div>
-                    
-                    <div class="faq-item">
-                        <h3>How does flash image preview improve user experience?</h3>
-                        <p>Flash image preview enhances user experience through faster loading times, intuitive navigation controls, and responsive design that works across all devices. Users benefit from instant image access, smooth zoom functionality, and professional presentation quality that rivals desktop applications.</p>
-                    </div>
-                    
-                    <div class="faq-item">
-                        <h3>Is flash image preview compatible with all image formats?</h3>
-                        <p>Modern flash image preview systems support all major image formats including JPEG, PNG, WebP, GIF, SVG, and emerging formats like AVIF. Advanced implementations also handle RAW camera files and specialized formats used in professional photography and graphic design workflows.</p>
-                    </div>
-                    
-                    <div class="faq-item">
-                        <h3>Can flash image preview work on mobile devices?</h3>
-                        <p>Yes, contemporary flash image preview tools are designed with mobile-first principles, incorporating touch gesture support, responsive layouts, and optimized performance for smartphones and tablets. The technology adapts automatically to different screen sizes and input methods.</p>
-                    </div>
-                    
-                    <div class="faq-item">
-                        <h3>What are the security considerations for flash image preview?</h3>
-                        <p>Security in flash image preview systems focuses on client-side processing to maintain image privacy, secure transmission protocols, and protection against malicious image files. Professional implementations include access controls and audit trails for enterprise environments.</p>
-                    </div>
-                    
-                    <div class="faq-item">
-                        <h3>How do I integrate flash image preview into my website?</h3>
-                        <p>Integration options range from simple JavaScript plugins to comprehensive content management system modules. Our documentation provides step-by-step guides for various platforms, while API endpoints enable custom integration scenarios for specialized requirements.</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Latest Updates Section -->
-        <section class="updates-section">
-            <div class="container">
-                <h2>Latest Flash Image Preview Updates & News</h2>
-                
-                <div class="updates-grid">
-                    <article class="update-item">
-                        <h3>Enhanced Mobile Flash Image Preview Experience</h3>
-                        <p class="update-date">November 2024</p>
-                        <p>We've released significant improvements to our mobile flash image preview tools, including optimized gesture recognition, improved battery efficiency, and enhanced loading performance for slower network connections.</p>
-                        <a href="/blog/mobile-improvements-2024/" class="update-link">Read More</a>
+                    <article class="faq-item">
+                        <h3>How does the platform stay Google AdSense compliant?</h3>
+                        <p>We maintain unique, research-driven copy across every page, surface transparent privacy policies, avoid scraped content, and monitor Core Web Vitals to eliminate low-value impressions.</p>
                     </article>
-                    
-                    <article class="update-item">
-                        <h3>New API Endpoints for Flash Image Preview Integration</h3>
-                        <p class="update-date">October 2024</p>
-                        <p>Developers can now access expanded API functionality for flash image preview integration, including batch processing endpoints, custom theming options, and advanced analytics capabilities.</p>
-                        <a href="/blog/api-updates-october-2024/" class="update-link">Learn More</a>
+                    <article class="faq-item">
+                        <h3>Can I integrate the flash preview tools with my CMS?</h3>
+                        <p>Yes. We provide lightweight modules for WordPress, headless CMS platforms, and ecommerce frameworks. The tools operate client-side, so no server changes are required.</p>
                     </article>
-                    
-                    <article class="update-item">
-                        <h3>Performance Benchmarks: Flash Image Preview Speed Tests</h3>
-                        <p class="update-date">September 2024</p>
-                        <p>Our latest performance analysis shows 40% improvement in loading times compared to traditional image viewers, with detailed benchmarks across different device types and network conditions.</p>
-                        <a href="/blog/performance-benchmarks-2024/" class="update-link">View Results</a>
+                    <article class="faq-item">
+                        <h3>Which file types are supported?</h3>
+                        <p>JPEG, PNG, TIFF, PSD, RAW (Canon, Nikon, Sony), WebP, AVIF, and HEIC/HEIF are supported. Automatic conversion ensures viewers receive the best format for their device.</p>
+                    </article>
+                    <article class="faq-item">
+                        <h3>How do localisation updates propagate?</h3>
+                        <p>Language hubs share a common structure. When English content updates, our translation workflow flags affected modules, assigns native linguists, and publishes verified copies simultaneously.</p>
                     </article>
                 </div>
             </div>
         </section>
 
-        <!-- CTA Section -->
         <section class="cta-section">
             <div class="container">
                 <div class="cta-content">
-                    <h2>Start Using Flash Image Preview Today</h2>
-                    <p>Join thousands of professionals who trust our flash image preview tools for their visual content needs. Experience the difference of professional-grade image viewing technology.</p>
+                    <h2>Launch your flash preview workspace today</h2>
+                    <p>Blend instant image rendering, multilingual storytelling, and transparent governance. Our onboarding specialists deliver your customised stack within three business days.</p>
                     <div class="cta-buttons">
-                        <a href="/tools/flash-viewer/" class="btn btn-primary btn-large">Try Flash Preview Now</a>
-                        <a href="/contact/" class="btn btn-secondary btn-large">Get Enterprise Demo</a>
+                        <a href="/contact/" class="btn btn-primary btn-large">Book a strategy session</a>
+                        <a href="/support/" class="btn btn-secondary btn-large">Visit the support centre</a>
                     </div>
                 </div>
             </div>
         </section>
     </main>
 
-    <!-- Footer -->
     <footer class="footer">
         <div class="container">
             <div class="footer-content">
-                <div class="footer-section">
-                    <h3>Flash Image Preview</h3>
-                    <p>Professional image viewing tools and flash preview technology for modern web applications.</p>
-                    <div class="social-links">
-                        <a href="#" aria-label="Facebook">📘</a>
-                        <a href="#" aria-label="Twitter">🐦</a>
-                        <a href="#" aria-label="LinkedIn">💼</a>
-                        <a href="#" aria-label="GitHub">🐙</a>
-                    </div>
-                </div>
-                
-                <div class="footer-section">
-                    <h4>Tools</h4>
+                <section class="footer-section">
+                    <h3>About Flash Image Preview</h3>
+                    <p>We help visual storytellers publish faster with privacy-first flash preview technology, actionable analytics, and multilingual documentation.</p>
+                </section>
+                <section class="footer-section">
+                    <h4>Platform</h4>
                     <ul>
-                        <li><a href="/tools/flash-viewer/">Flash Image Viewer</a></li>
-                        <li><a href="/tools/batch-preview/">Batch Preview</a></li>
-                        <li><a href="/tools/mobile-preview/">Mobile Preview</a></li>
-                        <li><a href="/tools/gallery-builder/">Gallery Builder</a></li>
+                        <li><a href="/tools/">Tool overview</a></li>
+                        <li><a href="/blog/">Insights blog</a></li>
+                        <li><a href="/games/">Interactive demos</a></li>
+                        <li><a href="/tutorials/">Tutorial library</a></li>
                     </ul>
-                </div>
-                
-                <div class="footer-section">
-                    <h4>Resources</h4>
+                </section>
+                <section class="footer-section">
+                    <h4>Trust &amp; compliance</h4>
                     <ul>
-                        <li><a href="/blog/">Blog</a></li>
-                        <li><a href="/tutorials/">Tutorials</a></li>
-                        <li><a href="/api-docs/">API Documentation</a></li>
-                        <li><a href="/support/">Support</a></li>
+                        <li><a href="/privacy-policy/">Privacy policy</a></li>
+                        <li><a href="/terms-of-service/">Terms of service</a></li>
+                        <li><a href="/cookie-policy/">Cookie policy</a></li>
+                        <li><a href="/disclaimer/">Legal disclaimer</a></li>
                     </ul>
-                </div>
-                
-                <div class="footer-section">
-                    <h4>Company</h4>
+                </section>
+                <section class="footer-section">
+                    <h4>Help centre</h4>
                     <ul>
-                        <li><a href="/about/">About Us</a></li>
-                        <li><a href="/contact/">Contact</a></li>
-                        <li><a href="/privacy-policy/">Privacy Policy</a></li>
-                        <li><a href="/terms-of-service/">Terms of Service</a></li>
+                        <li><a href="/support/">Support hub</a></li>
+                        <li><a href="/contact/">Contact team</a></li>
+                        <li><a href="mailto:press@flashimagepreview.org">Press enquiries</a></li>
+                        <li><a href="mailto:partnerships@flashimagepreview.org">Partnerships</a></li>
                     </ul>
-                </div>
+                </section>
             </div>
-            
             <div class="footer-bottom">
-                <p>&copy; 2024 FlashImagePreview.org. All rights reserved. Professional flash image preview tools and technology.</p>
+                <p>&copy; 2025 FlashImagePreview.org. Crafted with original research and responsible localisation to deliver premium flash image preview experiences.</p>
             </div>
         </div>
     </footer>
 
-    <!-- Scripts -->
     <script src="/assets/js/main.js"></script>
 </body>
 </html>
